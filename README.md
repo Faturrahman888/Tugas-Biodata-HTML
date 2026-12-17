@@ -1,2 +1,2 @@
-# Tugas-Biodata-HTML
-Tugas pelajaran PPLG kelas XI RPL membuat halaman biodata menggunakan HTML
+# Tugas-Projek-Mingguan-PPLG
+Repository Github yang berisi tugas-tugas mingguan anak SMK Muhammadiyah 3 Tangsel berupa projek pembuatan website dinamis.
