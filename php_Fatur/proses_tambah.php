@@ -1,27 +1,17 @@
 <?php
     include 'koneksi.php';
 
-    if (isset($_POST['simpan'])) {
-
         $user = $_POST['input_username'];
         $pass = $_POST['input_password'];
         $role = $_POST['input_role'];
 
-        $query = "INSERT INTO users (username, password, role) VALUES (?, ?, ?)";
+        $query_update = "INSERT INTO users (username, password, role) VALUES ('$user', '$pass', '$role')";
 
-        $stmt = mysqli_prepare($koneksi, $query);
+        $eksekusi = mysqli_query($koneksi, $query_update);
 
-        mysqli_stmt_bind_param($stmt, "sss", $user, $pass, $role);
-
-        if (mysqli_stmt_execute($stmt)) {
+        if ($eksekusi) {
             header("Location: data_users.php");
-            exit;
         } else {
-            echo "Gagal menambahkan data!";
+            echo "Gagal menyimpan data ke lemari besi MySQL!";
         }
-
-    } else {
-        header("Location: tambah.php");
-        exit;
-    }
 ?>
